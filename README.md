@@ -1,6 +1,6 @@
 ## Hi, I'm Ankit! 👋
 
-Computational biologist moving into machine learning. During my PhD at IMBA (Vienna) I worked on two strands: GPU-scale molecular dynamics of DNA repair (RecA/RecN-driven homology search) and genomics data processing, and analysis (Hi-C/Micro-C, PRO-cap, variant calling). Now I want to apply these skills to a more broader problems in human disease and genetics.
+Computational biologist moving into machine learning. During my PhD at IMBA (Vienna) I worked on two strands: GPU-scale molecular dynamics of DNA repair (RecA/RecN-driven homology search) and genomics data processing and analysis (Hi-C/Micro-C, PRO-cap, variant calling). Now I want to apply these skills to broader problems in human disease and genetics.
 
 <!--
 **MasterChief1O7/MasterChief1O7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
